@@ -1,0 +1,14 @@
+node_modules/
+uploads/
+.DS_Store
+*.swp
+*.swo
+*~
+.flutter-plugins-dependencies
+.dart_tool/
+.packages
+*.lock
+build/
+dist/
+.env
+*.log

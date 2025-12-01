@@ -1,0 +1,61 @@
+{
+  "info": {
+    "name": "SmartTracker Mock API",
+    "_postman_id": "smarttracker-mock-api",
+    "description": "Postman collection for the mock SmartTracker API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Activities",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/activities",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "4000",
+          "path": ["activities"]
+        }
+      }
+    },
+    {
+      "name": "Create Activity (multipart)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "latitude", "value": "12.9716", "type": "text" },
+            { "key": "longitude", "value": "77.5946", "type": "text" },
+            { "key": "timestamp", "value": "2025-12-01T12:00:00Z", "type": "text" },
+            { "key": "image", "type": "file", "src": "" }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:4000/activities",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "4000",
+          "path": ["activities"]
+        }
+      }
+    },
+    {
+      "name": "Delete Activity",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/activities/:id",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "4000",
+          "path": ["activities", ":id"]
+        }
+      }
+    }
+  ]
+}
